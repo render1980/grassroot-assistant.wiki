@@ -1,3 +1,9 @@
+[Redis](https://redis.io) is used to store:
+
+* geo location of a group (longitude, latitude)
+* group admins ids (they will be noticed if user wants to join a group)
+* group description
+
 ### Current Location
 
 ```
