@@ -48,3 +48,16 @@ HSET desc test_group description
 ```
 HGET desc test_group
 ```
+
+***
+
+#### Get all keys in a geo namespace
+
+```
+ZRANGE geos 0 -1
+```
+
+#### Get geo data for item in geos namespace
+```
+GEOPOS geos group1
+```
